@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- App Identity -->
+    <key>CFBundleDisplayName</key>
+    <string>BookMyShow</string>
+    <key>CFBundleName</key>
+    <string>BookMyShow</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.sameernikhil.BookMyShow</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <!-- Required for iOS -->
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+
+    <!-- Launch Screen -->
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+
+    <!-- Orientation -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+
+    <!-- Status Bar -->
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <true/>
+
+    <!-- Network Security -->
+    <!-- Network Security -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+
+    <!-- Face ID Permission -->
+    <key>NSFaceIDUsageDescription</key>
+    <string>We use Face ID to securely confirm your ticket purchase.</string>
+
+</dict>
+</plist>
+
+<!--Where to add new security permissions in the future:-->
+<!--1. For new API domains (like adding a payment gateway API):-->
+<!--Add inside the <key>NSExceptionDomains</key> section:-->
