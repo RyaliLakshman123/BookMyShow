@@ -5,7 +5,6 @@
 
 A modern BookMyShow-inspired iOS application built using SwiftUI that delivers a seamless movie ticket booking experience. The app allows users to browse the latest movies, view detailed information, select theatres, showtimes, choose seats, complete a secure payment simulation using Face ID or device authentication, and access booked tickets from a dedicated Tickets section.
 
-⸻
 
 ✨ Features
 
@@ -19,7 +18,6 @@ A modern BookMyShow-inspired iOS application built using SwiftUI that delivers a
 * 🌙 Modern SwiftUI Interface with Smooth Navigation
 * ⚡ Fast and Responsive User Experience
 
-⸻
 
 🛠 Tech Stack
 
@@ -35,7 +33,6 @@ A modern BookMyShow-inspired iOS application built using SwiftUI that delivers a
 * Git & GitHub
 * Xcode
 
-⸻
 
 📡 API & Backend
 
